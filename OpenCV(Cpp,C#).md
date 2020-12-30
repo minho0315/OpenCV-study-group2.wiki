@@ -85,3 +85,40 @@ C:\Users\Administrator\Documents\opencv\build\x64\vc15\bin 경로로 들어갑�
 복사한 파일들을 붙여넣기합니다.
 ![13](https://user-images.githubusercontent.com/62683035/103366238-679a0980-4b05-11eb-9b20-5f6194d89370.PNG)
 
+
+#### 5. 이미지 테스트
+
+
+아무 이미지나 파일 이름을 Lenna.png로 설정해서 프로젝트 폴더 안에 저장합니다.
+
+![15](https://user-images.githubusercontent.com/62683035/103366622-77661d80-4b06-11eb-859f-71666289587e.PNG)
+
+main.cpp에 코드를 입력합니다.
+
+```
+#include <opencv2/imgcodecs.hpp>
+#include <opencv2/videoio.hpp>
+#include <opencv2/highgui.hpp>
+
+#include <iostream>
+#include <stdio.h>
+
+using namespace cv;
+using namespace std;
+
+
+int main(int ac, char** av) {
+
+	Mat img = imread("Lenna.png"); //자신이 저장시킨 이미지 이름이 입력되어야 함, 확장자까지
+
+	imshow("img", img);
+	waitKey(0);
+
+	return 0;
+}
+```
+
+실행하면 이미지가 뜨는 것을 확인할 수 있습니다.
+
+![16](https://user-images.githubusercontent.com/62683035/103366881-03784500-4b07-11eb-920b-1cc2e2c55c38.PNG)
+
