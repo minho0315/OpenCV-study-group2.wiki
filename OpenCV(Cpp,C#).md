@@ -123,3 +123,4 @@ int main(int ac, char** av) {
 
 ![16](https://user-images.githubusercontent.com/62683035/103366881-03784500-4b07-11eb-920b-1cc2e2c55c38.PNG)
 
+[출처 - 3D모델링 프린팅 후가공 전문 DIYver](https://diyver.tistory.com/50)
