@@ -48,12 +48,16 @@ OpenCV를 설치합니다.
 ![7](https://user-images.githubusercontent.com/62683035/103365323-2ef93080-4b03-11eb-8bb0-f2bcf8f67450.PNG)  
 
 
-C/C++ 탭 - 일반에서 추가 포함 디렉터리에 OpenCV의 include파일 경로를 넣습니다. ex) C:\Users\Administrator\Documents\opencv\build\include
+C/C++ 탭 - 일반에서 추가 포함 디렉터리에 OpenCV의 include파일 경로를 넣습니다.
+
+ex) C:\Users\Administrator\Documents\opencv\build\include
 
 ![8](https://user-images.githubusercontent.com/62683035/103365324-302a5d80-4b03-11eb-9ef0-fc39c99506af.PNG)
 
 
-링커 탭 - 일반에서 추가 포함 디렉터리에 OpneCV의 lib파일 경로를 넣습니다. ex) C:\Users\Administrator\Documents\opencv\build\x64\vc15\lib
+링커 탭 - 일반에서 추가 포함 디렉터리에 OpneCV의 lib파일 경로를 넣습니다. 
+
+ex) C:\Users\Administrator\Documents\opencv\build\x64\vc15\lib
 
 ![9](https://user-images.githubusercontent.com/62683035/103365326-315b8a80-4b03-11eb-936f-afc3cedc2f08.PNG)
 
@@ -84,6 +88,7 @@ C:\Users\Administrator\Documents\opencv\build\x64\vc15\bin 경로로 들어갑�
 
 
 복사한 파일들을 붙여넣기합니다.
+
 ![13](https://user-images.githubusercontent.com/62683035/103366238-679a0980-4b05-11eb-9b20-5f6194d89370.PNG)
 
  <br/> <br/>
