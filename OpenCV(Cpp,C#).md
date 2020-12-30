@@ -5,6 +5,7 @@ OpenCV를 C++로 사용하고 싶다면 우선 VisualStudio가 설치되어 있�
 
 [VisualStudio 설치 방법](https://diyver.tistory.com/49)
 
+ <br/> <br/>
 #### 1. OpenCV 다운로드
 
 [OpenCV 다운사이트](https://opencv.org/releases/)
@@ -13,7 +14,7 @@ OpenCV 3.4.12 버전을 다운 받았습니다.
 
 ![1](https://user-images.githubusercontent.com/62683035/103363485-8a74ef80-4afe-11eb-8d2e-c378868bb669.PNG)
 
-
+ <br/> <br/>
 #### 2. OpenCV 설치
 
 ![2](https://user-images.githubusercontent.com/62683035/103363975-da07eb00-4aff-11eb-8243-01462f9a256a.PNG)
@@ -24,7 +25,7 @@ OpenCV를 설치합니다.
 
 경로는 기본 경로로 설정했습니다.
 
-
+ <br/> <br/>
 #### 3. Visual Studio 세팅
 
 새 프로젝트 만들기 - Windows 데스크톱 마법사 (프로젝트 이름은 OpenCV3412 로 설정했습니다.)
@@ -66,7 +67,7 @@ C/C++ 탭 - 일반에서 추가 포함 디렉터리에 OpenCV의 include파일 �
 
 ![11](https://user-images.githubusercontent.com/62683035/103365921-9c599100-4b04-11eb-9df6-925723912e5c.PNG)
 
-
+ <br/> <br/>
 #### 4. OpenCV dll 파일 복사 및 붙여넣기
 
 
@@ -85,7 +86,7 @@ C:\Users\Administrator\Documents\opencv\build\x64\vc15\bin 경로로 들어갑�
 복사한 파일들을 붙여넣기합니다.
 ![13](https://user-images.githubusercontent.com/62683035/103366238-679a0980-4b05-11eb-9b20-5f6194d89370.PNG)
 
-
+ <br/> <br/>
 #### 5. 이미지 테스트
 
 
