@@ -25,3 +25,38 @@ OpenCV를 설치합니다.
 경로는 기본 경로로 설정했습니다.
 
 
+#### 3. Visual Studio 세팅
+
+새 프로젝트 만들기 - Windows 데스크톱 마법사 (프로젝트 이름은 OpenCV3412 로 설정했습니다.)
+
+![4](https://user-images.githubusercontent.com/62683035/103364381-fc4e3880-4b00-11eb-9109-14bddb15f877.PNG)
+
+
+프로젝트 생성 후에 새로운 소스코드(main.cpp) 생성합니다. (단축키 Ctrl + Shift + A)
+
+![5](https://user-images.githubusercontent.com/62683035/103364583-872f3300-4b01-11eb-8f06-3584cf593ea6.PNG)
+
+
+프로젝트 - OpenCV3412속성 클릭합니다.
+
+![6](https://user-images.githubusercontent.com/62683035/103364823-0de41000-4b02-11eb-9aef-24179aa3bff6.PNG)
+
+
+속성 페이지의 구성은 "모든 구성" 플랫폼은 "x64"로 설정합니다.
+
+![7](https://user-images.githubusercontent.com/62683035/103365323-2ef93080-4b03-11eb-8bb0-f2bcf8f67450.PNG)  
+
+
+C/C++ 탭 - 일반에서 추가 포함 디렉터리에 OpenCV의 include파일 경로를 넣습니다. ex) C:\Users\Administrator\Documents\opencv\build\include
+
+![8](https://user-images.githubusercontent.com/62683035/103365324-302a5d80-4b03-11eb-9ef0-fc39c99506af.PNG)
+
+
+링커 탭 - 일반에서 추가 포함 디렉터리에 OpneCV의 lib파일 경로를 넣습니다. ex) C:\Users\Administrator\Documents\opencv\build\x64\vc15\lib
+
+![9](https://user-images.githubusercontent.com/62683035/103365326-315b8a80-4b03-11eb-936f-afc3cedc2f08.PNG)
+
+
+링커 탭 - 입력에서 추가 종속성 끝에 opencv_world3412d.lib; 를 넣습니다. ( OpenCV 버전에 따라 달라질 수 있습니다.)
+
+![10](https://user-images.githubusercontent.com/62683035/103365330-33254e00-4b03-11eb-9859-797820902eea.PNG)
