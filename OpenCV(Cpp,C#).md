@@ -60,3 +60,28 @@ C/C++ 탭 - 일반에서 추가 포함 디렉터리에 OpenCV의 include파일 �
 링커 탭 - 입력에서 추가 종속성 끝에 opencv_world3412d.lib; 를 넣습니다. ( OpenCV 버전에 따라 달라질 수 있습니다.)
 
 ![10](https://user-images.githubusercontent.com/62683035/103365330-33254e00-4b03-11eb-9859-797820902eea.PNG)
+
+
+마지막으로 Debug와 x64를 설정합니다.
+
+![11](https://user-images.githubusercontent.com/62683035/103365921-9c599100-4b04-11eb-9df6-925723912e5c.PNG)
+
+
+#### 4. OpenCV dll 파일 복사 및 붙여넣기
+
+
+C:\Users\Administrator\Documents\opencv\build\x64\vc15\bin 경로로 들어갑니다.
+
+그 중에 opencv_world3412.dll, opencv_world3412d.dll 파일들만 복사합니다.
+
+![12](https://user-images.githubusercontent.com/62683035/103366234-65d04600-4b05-11eb-95af-f24287e41623.PNG)
+
+
+프로젝트 우클릭 -> 파일탐색기에서 폴더 열기를 클릭합니다.
+
+![14](https://user-images.githubusercontent.com/62683035/103366252-741e6200-4b05-11eb-90fb-c9c67741fcec.PNG)
+
+
+복사한 파일들을 붙여넣기합니다.
+![13](https://user-images.githubusercontent.com/62683035/103366238-679a0980-4b05-11eb-9b20-5f6194d89370.PNG)
+
