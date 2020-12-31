@@ -4,7 +4,7 @@
 
 
 
-#### 1. OpenCV를 다운받습니다.
+#### 1. OpenCvSharp4를 다운받습니다.
 <img src="https://user-images.githubusercontent.com/62785823/103407545-62d76300-4ba2-11eb-83ec-3d67f459cfb8.PNG" width="80%" height="80%">
 
 
