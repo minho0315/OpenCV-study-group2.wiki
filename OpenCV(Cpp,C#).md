@@ -1,3 +1,104 @@
+# 2020-12-30
+
+### C# OpenCV 설치하기
+
+#### 1. visual studio 세팅
+
+새 프로젝트 - Windows Forms 앱(.NET Framework) - 만들기
+
+![1](https://user-images.githubusercontent.com/62683035/103393955-0015a580-4b69-11eb-88eb-be7b909719c3.PNG)
+
+<br/>
+
+#### 2. OpenCV 설치
+
+상단에 프로젝트 - NuGet 패키지 관리 클릭합니다.
+
+![2](https://user-images.githubusercontent.com/62683035/103394040-5edb1f00-4b69-11eb-95da-458dd49775b2.PNG)
+
+
+찾아보기 - 검색창에 "openCVSharp" 검색 - OpenCvSharp-AnyCPU 선택 후 설치 클릭합니다.
+
+![3](https://user-images.githubusercontent.com/62683035/103394088-c1341f80-4b69-11eb-9630-3505df61606b.PNG)
+
+
+그냥 확인 클릭합니다.
+
+![4](https://user-images.githubusercontent.com/62683035/103394268-b928af80-4b6a-11eb-907d-cffb8d9fad73.PNG)
+
+
+설치됨을 클릭하여 확인합니다.
+
+![6](https://user-images.githubusercontent.com/62683035/103394273-bfb72700-4b6a-11eb-9c7b-e228891de1aa.PNG)
+
+
+시작 버튼 클릭하여 OpenCVSharp을 프로젝트에 등록합니다.
+
+![7](https://user-images.githubusercontent.com/62683035/103394274-c0e85400-4b6a-11eb-8bfe-cae6e41cf1b1.PNG)
+
+
+Form1.cs[디자인]을 클릭한 후에 상단 보기 - 도구상자를 클릭합니다.
+
+도구상자에 PictureBoxIpl이 있는지 확인하고, 도구가 보인다면 정상 설치 완료했습니다.
+
+![8](https://user-images.githubusercontent.com/62683035/103394338-3ce29c00-4b6b-11eb-81fa-1a1667f1faf1.PNG)
+
+<br/>
+
+#### 3. 이미지 출력하기
+
+도구상자에서 PictureBoxIpol을 선택 후에 Form1에 생성합니다.
+
+![9](https://user-images.githubusercontent.com/62683035/103394492-3a347680-4b6c-11eb-9681-a623db5fd9e8.PNG)
+
+
+프로젝트 상단에 보기 - 속성 창을 클릭 후에 생성한 PictureBoxIpol을 클릭해서 속성을 설정합니다.
+
+* size : 300, 300 
+* SizeMode : StretchImage
+
+![10](https://user-images.githubusercontent.com/62683035/103394605-e4140300-4b6c-11eb-84f6-9a16cdd78725.PNG)
+
+
+pictureBoxIpol이 아닌 Form1윈도우창 아무 부분이나 더블 클릭하면 코드 창으로 넘어갑니다.
+
+Form1_Load 메소드가 추가되어 있습니다.
+
+![11](https://user-images.githubusercontent.com/62683035/103394732-9fd53280-4b6d-11eb-9b94-99603957c7d3.PNG)
+
+namespace에 OpenCV를 사용할 수 있도록 선언합니다.
+```
+using OpenCvSharp;
+```
+
+Form1_Load 안에 코드를 추가해 줍니다.
+
+```
+private void Form1_Load(object sender, EventArgs e)
+{
+    using (IplImage ipl = new IplImage("../../opencv.png", LoadMode.AnyColor))
+    { 
+        pictureBoxIpl1.ImageIpl = ipl;
+    } 
+}
+```
+
+아무 이미지나 선택하여 파일 명을 "opencv.png" 로 놓고 프로젝트 파일에 넣습니다.
+
+![12](https://user-images.githubusercontent.com/62683035/103394881-7ff23e80-4b6e-11eb-98d0-91b26ccaddf7.PNG)
+
+
+시작 버튼을 눌러 실행하면 성공입니다.
+
+![13](https://user-images.githubusercontent.com/62683035/103394940-e6775c80-4b6e-11eb-981f-ac2516264d1b.PNG)
+
+
+[출처 - Daehee Yun](https://076923.github.io/posts/C-opencv-4/)
+
+<br/>
+<br/>
+<br/>
+
 # 2020-12-29
 ### C++ OpenCV 설치하기
 
