@@ -1,28 +1,5 @@
 ## 1.이미지 불러오고 보여주기
 
-```
-#include <opencv2/opencv.hpp>
-
-using namespace cv;
-using namespace std;
-
-int main(int ac, char** av) {
-
-	Mat img_1 = imread("Lenna.png",0);	//이미지를 grayscale로 불러옴
-
-	Mat img_2 = img_1 * 2;
-	Mat img_3 = img_1 / 2;
-
-	imshow("original", img_1);
-	imshow("img_mul", img_2);
-	imshow("img_div", img_3);
-
-	waitKey(0);
-
-	return 0;
-}
-```
-
 이미지 읽기 & 불러오기 ( Image Read, imread() )
 
 ```
@@ -40,6 +17,8 @@ fileName : 불러오고자 하는 이미지의 경로를 입력
 
 flag : 불러오는 옵션
 
+<br/>
+
 이미지 보여주기 ( Image Show, imshow() )
 
 ```
@@ -55,11 +34,15 @@ windowName : 이미지를 보여줄 윈도우 창의 이름을 입력
 
 image : Mat 형식의 image 변수 이름을 입력
 
+<br/>
+
 waitKey(delay time)
 
 delay time : 키입력을 기다릴 시간을 입력 
 
 보통 imshow() 함수를 사용하게 되면, 거의 waitKey()함수가 필수적으로 따라온다.
+
+<br/>
 
 테스트 코드
 
@@ -141,6 +124,8 @@ int main(int ac, char** av) {
 
 ![2](https://user-images.githubusercontent.com/62683035/103482443-52ceb600-4e24-11eb-8c60-d9dde7ad532e.PNG)
 
+<br/>
+
 ## 3\. 이미지 밝기 조절
 
 OpenCV를 사용해서 영상처리를 할 때 흑백(grayscale) 이미지에서 연산을 처리해야 한다.
@@ -150,6 +135,8 @@ OpenCV를 사용해서 영상처리를 할 때 흑백(grayscale) 이미지에서
 grayscale 이미지에서 밝기를 조절하는 방법을 알아보려고 한다.
 
 가장 쉬운 방법은 사칙연산을 이용한 밝기 조절이다.
+
+<br/>
 
 **덧셈 뺄셈**
 
@@ -182,6 +169,8 @@ int main(int ac, char** av) {
 
 ![3](https://user-images.githubusercontent.com/62683035/103482447-53674c80-4e24-11eb-969e-29122b10a888.PNG)
 
+<br/>
+
 **곱셈 나눗셈**
 
 테스트 코드
@@ -212,6 +201,8 @@ int main(int ac, char** av) {
 결과
 
 ![4](https://user-images.githubusercontent.com/62683035/103482439-4f3b2f00-4e24-11eb-9b0f-624cf96b7819.PNG)
+
+<br/>
 
 **Histogram을 이용한 이미지 밝기 조절**
 
