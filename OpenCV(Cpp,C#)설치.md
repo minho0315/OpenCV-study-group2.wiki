@@ -1,3 +1,64 @@
+# 2021-01-03
+
+### C# OpenCv 설치하기 (OpenCvSharp4 최신버전 설치)
+
+새 프로젝트 - 콘솔 앱(.NET Framework) - 만들기
+
+프로젝트 -  NuGet 패키지 관리 클릭
+
+찾아보기 - 검색창에 "openCVSharp4" 검색 - OpenCvSharp4 선택 후 설치 클릭
+
+윈도우에 경우 찾아보기 - 검색창에 "openCVSharp" 검색 - OpenCvSharp4.runtime.win 선택 후 설치 클릭
+
+설치 확인 코드
+````
+using OpenCvSharp;
+
+...
+
+class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine(Cv2.GetVersionString());
+        }
+    }
+````
+<br/>
+결과
+
+![1](https://user-images.githubusercontent.com/62683035/103484718-58cc9300-4e34-11eb-9747-0a13c68cf9da.PNG)
+
+<br/>
+
+### 이미지 출력
+
+이미지 출력 코드
+```
+using OpenCvSharp;
+
+...
+
+ class Program
+    {
+        static void Main(string[] args)
+        {
+            Mat image = Cv2.ImRead("../../opencv.png");
+            Cv2.ImShow("image", image);
+            Cv2.WaitKey(0);
+            Cv2.DestroyAllWindows();
+        }
+    }
+```
+
+<br/>
+
+결과
+
+![2](https://user-images.githubusercontent.com/62683035/103484815-f2944000-4e34-11eb-9efc-0af674d1a007.PNG)
+
+
+
 # 2020-12-30
 
 ### C# OpenCV 설치하기
@@ -10,7 +71,7 @@
 
 <br/>
 
-#### 2. OpenCV 설치
+#### 2. OpenCV 설치 (OpenCvSharp-AnyCPU)
 
 상단에 프로젝트 - NuGet 패키지 관리 클릭합니다.
 
