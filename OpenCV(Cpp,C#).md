@@ -1,1 +1,1 @@
-test
+### [OpenCV(C++,C#)설치](https://github.com/minho0315/OpenCV-study-group2/wiki/OpenCV(Cpp,C%23)%EC%84%A4%EC%B9%98)
