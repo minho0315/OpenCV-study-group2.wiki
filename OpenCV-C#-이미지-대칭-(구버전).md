@@ -1,6 +1,6 @@
 # 2021-01-04
 <br/>
-1. 도구상자에서 PictureBoxIpl 4개를 Form 에 생성합니다.
+###1. 도구상자에서 PictureBoxIpl 4개를 Form 에 생성합니다.<br/>
 (원본, 좌우대칭, 상하대칭, 상하좌우대칭)
 
 <img src="https://user-images.githubusercontent.com/62785823/103551440-aeb14180-4eed-11eb-921a-33a1e548fdd9.png">
@@ -8,7 +8,7 @@
 
 <br/><br/><br/><br/>
 
-2. Form1_Load 를 만들고, 코드를 수정합니다
+###2. Form1_Load 를 만들고, 코드를 수정합니다
 
 ````
 using OpenCvSharp;
@@ -28,7 +28,7 @@ using OpenCvSharp;
 ````
 
 <br/><br/><br/>
-3. OpenCV 객체 Convert의 Symmetry_ 코드를 정의합니다.
+###3. OpenCV 객체 Convert의 Symmetry_ 코드를 정의합니다.
 
 ````
 
@@ -72,7 +72,7 @@ Cv.Flip() 코드가 입력받는 값은 Cv.Flip(원본, 결과, 대칭방향) �
 
 
 <br/><br/><br/>
-4. 추가적으로, 영상처리에서는 메모리관리가 매우 중요하므로, 클래스에 IDisposable 인터페이스를 추가합니다.
+###4. 추가적으로, 영상처리에서는 메모리관리가 매우 중요하므로, 클래스에 IDisposable 인터페이스를 추가합니다.
 * IDisposable란 관리되지 않은 메모리 해제를 위해 사용됩니다. (Dispose()를 구현해야함!)
 * Dispose()에서 이미지의 메모리 할당을 해제합니다.
 
