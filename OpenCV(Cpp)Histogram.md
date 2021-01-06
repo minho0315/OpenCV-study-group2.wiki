@@ -166,7 +166,7 @@ int main(int ac, char** av) {
 
 <br/>
 
-결과
+**결과**
 
 ![2](https://user-images.githubusercontent.com/62683035/103730256-c4c21d80-5025-11eb-9151-44f68c732c09.PNG)
 
