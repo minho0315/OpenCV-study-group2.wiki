@@ -1,6 +1,6 @@
 # 2021-01-03
 
-### C# OpenCv 설치하기 (OpenCVSharp4 최신버전 설치)
+### C# OpenCV 설치하기 (OpenCVSharp4 최신버전 설치)
 
 새 프로젝트 - 콘솔 앱(.NET Framework) - 만들기
 
