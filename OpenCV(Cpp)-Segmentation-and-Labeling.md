@@ -36,6 +36,7 @@ int main(int argc, char* argv[])
     }
     // Show output image
     imshow("Black Background Image", src);
+
     // 이미지를 선명하게하는 데 사용할 커널을 만든다.
     Mat kernel = (Mat_<float>(3, 3) <<
         1, 1, 1,
@@ -140,4 +141,14 @@ int main(int argc, char* argv[])
 
 **결과**
 
-![1](https://user-images.githubusercontent.com/62683035/104123917-27eae180-5391-11eb-991a-521df5036d89.PNG)
+![2](https://user-images.githubusercontent.com/62683035/104124254-27ebe100-5393-11eb-95f8-36b08f1eb39c.PNG)
+
+## 출처
+
+코드
+
+https://docs.opencv.org/3.4.12/d2/dbd/tutorial_distance_transform.html
+
+이미지
+
+http://www.ssacstat.com/base/cs/cs_05.php?com_board_basic=read_form&com_board_idx=543&topmenu=5&left=5&&com_board_search_code=&com_board_search_value1=&com_board_search_value2=&com_board_page=33&
