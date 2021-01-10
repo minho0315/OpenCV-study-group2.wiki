@@ -12,4 +12,4 @@
 
 ### [OpenCV(Cpp) Segmentation and Labeling](https://github.com/minho0315/OpenCV-study-group2/wiki/OpenCV(Cpp)-Segmentation-and-Labeling)
 
-###[OpenCV(C#) Segmentation and Labeling](https://github.com/minho0315/OpenCV-study-group2/wiki/OpenCV(C%23)-Segmentation-and-Labeling)
+### [OpenCV(C#) Segmentation and Labeling](https://github.com/minho0315/OpenCV-study-group2/wiki/OpenCV(C%23)-Segmentation-and-Labeling)
