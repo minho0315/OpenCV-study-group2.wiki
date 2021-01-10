@@ -4,7 +4,7 @@
  
 이진 이미지의 파생 표현을 얻기 위해 distanceTransform 사용
 
-OpenCV 함수 cv :: watershed 를 사용하여 이미지의 개체를 배경에서 분리
+watershed 를 사용하여 이미지의 개체를 배경에서 분리
 
 실습 코드
 
