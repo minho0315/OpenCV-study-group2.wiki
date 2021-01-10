@@ -10,4 +10,4 @@
 
 ### [OpenCV(C#)Histogram](https://github.com/minho0315/OpenCV-study-group2/wiki/OpenCv(C%23)Histogram)
 
-###[OpenCV(Cpp) Segmentation and Labeling](https://github.com/minho0315/OpenCV-study-group2/wiki/OpenCV(Cpp)-Segmentation-and-Labeling)
+### [OpenCV(Cpp) Segmentation and Labeling](https://github.com/minho0315/OpenCV-study-group2/wiki/OpenCV(Cpp)-Segmentation-and-Labeling)
