@@ -1,6 +1,12 @@
-### 1. image Segmentation
+# 1. image Segmentation
 
-예제 코드
+이미지 선명화를 위해 filter2D 사용
+ 
+이진 이미지의 파생 표현을 얻기 위해 distanceTransform 사용
+
+OpenCV 함수 cv :: watershed 를 사용하여 이미지의 개체를 배경에서 분리
+
+실습 코드
 
 ```
 #include <opencv2/core.hpp>
@@ -152,3 +158,78 @@ https://docs.opencv.org/3.4.12/d2/dbd/tutorial_distance_transform.html
 이미지
 
 http://www.ssacstat.com/base/cs/cs_05.php?com_board_basic=read_form&com_board_idx=543&topmenu=5&left=5&&com_board_search_code=&com_board_search_value1=&com_board_search_value2=&com_board_page=33&
+
+<br/>
+
+# 2. Labeling
+
+레이블링( labeling ) 이란?
+
+인접한 같은 값을 갖는 픽셀끼리 하나의 그룹으로 묶어주는 작업이다.
+
+쉽게 말해서 이진화 이미지에서 경계를 이룬 영역에 이름(숫자)을 부여하는 작업이다.
+
+실습 코드
+
+```
+#include <opencv2/opencv.hpp>
+
+#include <windows.h>
+
+using namespace cv;
+using namespace std;
+
+int main(int ac, char** av)
+{
+	Mat img = imread("bacteria.tif");
+
+	Mat img_resize;
+	resize(img, img_resize, Size(img.cols * 3, img.rows * 3));
+
+	Mat img_gray;
+	cvtColor(img_resize, img_gray, COLOR_BGR2GRAY);
+
+	Mat img_threshold;
+	threshold(img_gray, img_threshold, 100, 255, THRESH_BINARY_INV);
+
+	Mat img_labels, stats, centroids;
+	int numOfLables = connectedComponentsWithStats(img_threshold, img_labels, stats, centroids, 8, CV_32S);
+
+	// 레이블링 결과에 사각형 그리고, 넘버 표시하기
+	for (int j = 1; j < numOfLables; j++) {
+		int area = stats.at<int>(j, CC_STAT_AREA);
+		int left = stats.at<int>(j, CC_STAT_LEFT);
+		int top = stats.at<int>(j, CC_STAT_TOP);
+		int width = stats.at<int>(j, CC_STAT_WIDTH);
+		int height = stats.at<int>(j, CC_STAT_HEIGHT);
+
+
+		rectangle(img_resize, Point(left, top), Point(left + width, top + height),
+			Scalar(0, 0, 255), 1);
+
+		putText(img_resize, to_string(j), Point(left + 20, top + 20), FONT_HERSHEY_SIMPLEX, 1, Scalar(255, 0, 0), 1);
+	}
+
+
+	imshow("img_resize", img_resize);
+
+	cout << "numOfLables : " << numOfLables - 1 << endl;	// 최종 넘버링에서 1을 빼줘야 함
+	waitKey(0);
+
+
+
+	return 0;
+}
+```
+
+<br/>
+
+**결과**
+
+![3](https://user-images.githubusercontent.com/62683035/104124949-19072d80-5397-11eb-975f-bc647c273039.PNG)
+
+## 출처
+
+https://diyver.tistory.com/139?category=911404
+
+
