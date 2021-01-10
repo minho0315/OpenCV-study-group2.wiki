@@ -4,6 +4,50 @@
 
 세그먼테이션(Segmentation)이란 이미지에서 각각의 픽셀들을 분류해 그룹화하는 것을 의미한다.
 
+예제 코드 (이진화)
+```
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using OpenCvSharp;
+using OpenCvSharp.Blob;
+
+namespace ImageSegmentationLabeling
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Mat src = new Mat("../../sample.png");
+            Mat gray = new Mat();
+            Mat binary = new Mat();
+
+            Cv2.CvtColor(src, gray, ColorConversionCodes.BGR2GRAY);
+            Cv2.Threshold(gray, binary, 150, 255, ThresholdTypes.Binary);
+
+            Cv2.ImShow("src", src);
+            Cv2.ImShow("dst", binary);
+            Cv2.WaitKey(0);
+        }
+    }
+}
+```
+
+<br/>
+
+**결과**
+
+![6](https://user-images.githubusercontent.com/62683035/104127870-e4e83880-53a7-11eb-821f-8d393fa47c24.PNG)
+
+## 출처
+
+https://076923.github.io/posts/C-opencv4-11/
+
+<br/>
+
+
 # Labeling
 
 영상이나 이미지에서 인접한 화소들을 묶어 하나의 객체로 판단하는 방식이다.
