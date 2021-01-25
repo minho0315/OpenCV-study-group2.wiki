@@ -18,6 +18,8 @@
 
 ### [OpenCV(C#) Transformation](https://github.com/minho0315/OpenCV-study-group2/wiki/OpenCV(C%23)-Transformation)
 
+### [OpenCV(Cpp) KeyboardLabeling](https://github.com/minho0315/OpenCV-study-group2/wiki/OpenCV(Cpp)-KeyboardLabeling)
+
 ### [OpenCV(C#) KeyboardLabeling](https://github.com/minho0315/OpenCV-study-group2/wiki/OpenCV(C%23)-KeyboardLabeling)
 
-### [OpenCV(Cpp) KeyboardLabeling](https://github.com/minho0315/OpenCV-study-group2/wiki/OpenCV(Cpp)-KeyboardLabeling)
+### [OpenCV(Cpp) QRcode scanner](https://github.com/minho0315/OpenCV-study-group2/wiki/OpenCV(Cpp)-QRcode-scanner)
