@@ -1,1 +1,1 @@
-프로젝트 기획안
+### [웹캠, 사진에서 옷을 추출하여 인물에 합성(옷입히기)](https://github.com/minho0315/OpenCV-study-group2/wiki/%EC%9B%B9%EC%BA%A0,-%EC%82%AC%EC%A7%84%EC%97%90%EC%84%9C-%EC%98%B7%EC%9D%84-%EC%B6%94%EC%B6%9C%ED%95%98%EC%97%AC-%EC%9D%B8%EB%AC%BC%EC%97%90-%ED%95%A9%EC%84%B1(%EC%98%B7%EC%9E%85%ED%9E%88%EA%B8%B0))
