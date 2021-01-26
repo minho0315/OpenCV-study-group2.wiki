@@ -23,3 +23,5 @@
 ### [OpenCV(C#) KeyboardLabeling](https://github.com/minho0315/OpenCV-study-group2/wiki/OpenCV(C%23)-KeyboardLabeling)
 
 ### [OpenCV(Cpp) QRcode scanner](https://github.com/minho0315/OpenCV-study-group2/wiki/OpenCV(Cpp)-QRcode-scanner)
+
+### [OpenCV(C#) QRcode scanner](https://github.com/minho0315/OpenCV-study-group2/wiki/OpenCV(C%23)-QRcode-scanner)
