@@ -14,7 +14,7 @@ QR코드 스캔 어플리케이션의 대다수가 이 어플리케이션을 이
 
 ![1](https://user-images.githubusercontent.com/62683035/106099694-7284a000-617e-11eb-9d69-2ebde0e01b06.PNG)
 
-2. OpenCVsharp4를 이용한 qr코드 인식 -> ZXing.Net을 이용한 qr코드 해독하기
+2. OpenCVsharp4를 이용한 이미지 전처리 -> ZXing.Net을 이용한 qr코드 해독하기
 
 ### 참고
 
