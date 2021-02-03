@@ -1,3 +1,40 @@
+# 2021-02-03
+
+### imread(파일명); 상황에 맞게 파일명 다르게 사용하기
+```
+...
+        int i = 1; // 몇번째 학생인지를 나타내는 변수
+
+void OMR()
+{
+        ...
+        string filename = "omr_test_";
+        filename.append(to_string(i));
+        filename.append(".png");
+
+        image = imread(filename, IMREAD_COLOR);
+        // image = imread("omr_test_(?).png");
+}
+
+
+int main()
+{
+    int n; // 학생의 수 (OMR 카드 수)
+    cout << "학생의 수를 입력해주세요 : ";
+    cin >> n;
+
+    for (int i = 0; i < n; i++) {
+        OMR();
+    }
+    ...
+}
+
+```
+
+
+
+# 2021-02-01
+
 ### 프로젝트 제목 
 
 OpenCV를 활용한 OMR카드 인식
