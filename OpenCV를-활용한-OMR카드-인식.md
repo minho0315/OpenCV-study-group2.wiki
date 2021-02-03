@@ -1,3 +1,5 @@
+### [OMR 검출을 위한 이해](https://github.com/minho0315/OpenCV-study-group2/wiki/OMR-%EA%B2%80%EC%B6%9C%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%9D%B4%ED%95%B4)
+
 # 2021-02-03
 
 ### imread(파일명); 상황에 맞게 파일명 다르게 사용하기
