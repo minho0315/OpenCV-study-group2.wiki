@@ -16,6 +16,9 @@ void OMR()
 
         image = imread(filename, IMREAD_COLOR);
         // image = imread("omr_test_(?).png");
+        ...
+
+        i++;
 }
 
 
